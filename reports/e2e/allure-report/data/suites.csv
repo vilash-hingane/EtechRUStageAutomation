@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","29631","User role: verify configured course content","chromium","2026-12-17","passed","2026-12-17","","course-journey.spec.ts","",""

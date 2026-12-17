@@ -1,0 +1,30 @@
+{
+  "name": "etechrustageautomation",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/run-tests.js tests/01-user-role-flow.spec.ts tests/02-course-verification.spec.ts",
+    "test:all": "node scripts/run-tests.js",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:cucumber": "cucumber-js --config cucumber.json",
+    "report": "playwright show-report",
+    "report:allure": "allure open reports/e2e/allure-report",
+    "trace": "playwright show-trace"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0",
+    "cucumber-html-reporter": "^5.0.2",
+    "playwright": "^1.65.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "baseURL": "https://stage.etechru.com",
+  "users": [
+    {
+      "key": "learner",
+      "usernameEnv": "ETECH_USERNAME",
+      "passwordEnv": "ETECH_PASSWORD"
+    },
+    {
+      "key": "learner2",
+      "usernameEnv": "ETECH_USER_2_USERNAME",
+      "passwordEnv": "ETECH_USER_2_PASSWORD"
+    }
+  ],
+  "courseCatalog": [
+    {
+      "id": 2966,
+      "title": "PKT_CR-E-Filing_Interpreter Dec 26",
+      "category": "GNR_PKT_December_2026"
+    }
+  ],
+  "courses": {
+    "morseExam": "Morse Final Exam 2",
+    "tasteOfNla": "A Taste of NLA",
+    "anxietyAndStress": "Anxiety and stress relief"
+  },
+  "category": "Agent Training Portal",
+  "report": {
+    "category": "Just for fun",
+    "startDate": "2025-11-07",
+    "endDate": "today",
+    "statuses": [
+      "Not Started",
+      "In Progress",
+      "Completed"
+    ],
+    "activityStatuses": [
+      "Not Completed",
+      "Completed"
+    ],
+    "types": [
+      "Course Completion",
+      "User Report",
+      "Activity Completion"
+    ]
+  },
+  "navigation": [
+    "Dashboard",
+    "Enrolled Courses",
+    "Course Library",
+    "Leaderboard",
+    "Certificates",
+    "Badges",
+    "Calendar",
+    "Challenges",
+    "Help"
+  ],
+  "challengeTabs": [
+    "All Challenges",
+    "My Challenges"
+  ]
+}

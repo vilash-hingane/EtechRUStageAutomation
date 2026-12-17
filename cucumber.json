@@ -1,0 +1,35 @@
+{
+  "default": {
+    "tags": "@UserFlow or @SupervisorFlow",
+    "dryRun": false,
+    "timeout": 30000,
+
+    
+  
+    "paths": [
+      "UserRoleEtechRU/FeatureFiles/**/*.feature"
+    ],
+    "require": [
+      "UserRoleEtechRU/Support/**/*.ts",
+      "UserRoleEtechRU/StepDefinition/**/*.ts"
+    ],
+  
+  
+
+
+    "requireModule": [
+      "ts-node/register"
+    ],
+
+    "formatOptions": {
+      "snippetInterface": "async-await"
+    },
+
+    "format": [
+      "progress-bar"
+    ],
+
+    "parallel": 0,
+    "retry": 0
+  }
+}
